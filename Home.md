@@ -1,4 +1,4 @@
-# MiniOS Wiki
+# <img width="40" height="40" alt="logo" src="https://github.com/user-attachments/assets/e7185b96-6336-4a6c-8f48-a14a2e68580c" />MiniOS Wiki
 
 MiniOS is a minimal, real, bootable Linux distro (Debian-based) with a
 small set of custom apps: Settings, Browser (with a WireGuard VPN toggle),
