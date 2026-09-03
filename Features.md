@@ -1,4 +1,4 @@
-# Features
+# <img width="40" height="40" alt="logo" src="https://github.com/user-attachments/assets/e7185b96-6336-4a6c-8f48-a14a2e68580c" />Features
 
 ## Desktop shell
 Bottom launcher bar: Settings, Browser, Task Manager, Games, Terminal,
