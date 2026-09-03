@@ -1,4 +1,4 @@
-# Security
+# <img width="40" height="40" alt="logo" src="https://github.com/user-attachments/assets/e7185b96-6336-4a6c-8f48-a14a2e68580c" />Security
 
 See [SECURITY.md](https://github.com/abhinavshukla91101-commits/micos/blob/main/SECURITY.md)
 in the repo for the full reporting policy.
